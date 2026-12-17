@@ -4,7 +4,6 @@ Documentação dos testes autorizados realizados em Kali Linux contra o Metasplo
 
 ## Evidências
 
-- Documento Word: [Documentacao-dos-testes.docx](Documentacao-dos-testes.docx)
 - Imagens: [`images/`](images/)
 - Wordlists: [`wordlists/`](wordlists/)
 
